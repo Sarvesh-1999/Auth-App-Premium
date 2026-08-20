@@ -1,4 +1,5 @@
 import express from "express";
+import { handleLogin, handleRegister } from "../controllers/auth-controllers.js";
 
 const router = express.Router();
 
